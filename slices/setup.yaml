@@ -8,6 +8,12 @@ slices:
     contents:
       common:
         /etc/inputrc:
+  
+  passwd:
+    contents:
+      common:
+        /etc/passwd:
+        /etc/shadow:
 
   copyright:
     contents:
