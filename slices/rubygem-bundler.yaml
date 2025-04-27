@@ -1,0 +1,13 @@
+package: rubygem-bundler
+
+slices:
+  bins:
+    contents:
+      common:
+        /usr/bin/bundle:
+        /usr/bin/bundler:
+  rbs:
+    contents:
+      common:
+        /usr/share/gems/gems/bundler-2.4.10/**:
+        /usr/share/gems/specifications/bundler-2.4.10.gemspec:
