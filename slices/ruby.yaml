@@ -16,6 +16,7 @@ slices:
     deps:
       - rubygem-psych_libs
       - rubygems_libs 
+      - rubygem-bigdecimal_libs
     contents:
       common:
         /usr/lib64/libruby.so.3.2:
@@ -27,6 +28,7 @@ slices:
         - ruby-irb_rbs
         - rubygem-psych_rbs
         - rubygems_rbs
+        - rubygem-bigdecimal_rbs
       common:
         /usr/share/ruby/**:
         /usr/share/systemtap/**:
