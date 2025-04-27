@@ -1,0 +1,15 @@
+package: gmp
+
+deps:
+  - gmp_copyright
+
+slices:
+  libs:
+    contents:
+      common:
+        /usr/lib64/libgmp.so.10:
+        /usr/lib64/libgmp.so.10.5.0:
+  copyright:
+    contents:
+      common:
+        /usr/share/licenses/gmp/**:
