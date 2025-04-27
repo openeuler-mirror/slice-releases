@@ -14,4 +14,4 @@ slices:
     contents:
       common:
         /usr/share/gems/**:
-        /usr/share/rubygems/rubygems/**:
+        /usr/share/rubygems/**:
