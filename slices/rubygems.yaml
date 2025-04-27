@@ -1,0 +1,17 @@
+package: rubygems
+
+slices:
+  bins:
+    contents:
+      common:
+        /usr/bin/gem:
+  libs:
+    contents:
+      common:
+        /usr/lib/gems/ruby:
+        /usr/lib64/gems/ruby:
+  rbs:
+    contents:
+      common:
+        /usr/share/gems/**:
+        /usr/share/rubygems/rubygems/**:

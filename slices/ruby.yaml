@@ -1,0 +1,49 @@
+package: ruby
+
+deps:
+  - ruby_copyright
+
+slices:
+  bins:
+    contents:
+      deps:
+        - ruby-irb_bins
+        - rubygems_bins
+      common:
+        /usr/bin/erb:
+        /usr/bin/ruby:
+  libs:
+    deps:
+      - rubygem-psych_libs
+      - rubygems_libs 
+    contents:
+      common:
+        /usr/lib64/libruby.so.3.2:
+        /usr/lib64/libruby.so.3.2.2:
+        /usr/lib64/ruby/**:
+  rbs:
+    contents:
+      deps:
+        - ruby-irb_rbs
+        - rubygem-psych_rbs
+        - rubygems_rbs
+      common:
+        /usr/share/ruby/**:
+        /usr/share/systemtap/**:
+        /usr/share/gems/gems/erb-4.0.2/libexec/erb:
+        /usr/share/gems/gems/irb-1.6.2/exe/irb:
+        /usr/share/gems/gems/prime-0.1.2:
+        /usr/share/gems/gems/prime-0.1.2/Gemfile:
+        /usr/share/gems/gems/prime-0.1.2/LICENSE.txt:
+        /usr/share/gems/gems/prime-0.1.2/README.md:
+        /usr/share/gems/gems/prime-0.1.2/Rakefile:
+        /usr/share/gems/gems/prime-0.1.2/bin:
+        /usr/share/gems/gems/prime-0.1.2/bin/console:
+        /usr/share/gems/gems/prime-0.1.2/bin/setup:
+        /usr/share/gems/gems/prime-0.1.2/lib:
+        /usr/share/gems/gems/prime-0.1.2/lib/prime.rb:
+        /usr/share/gems/specifications/prime-0.1.2.gemspec:
+  copyright:
+    contents:
+      common:
+        /usr/share/licenses/ruby/**:

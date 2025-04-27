@@ -1,0 +1,11 @@
+package: ruby-irb
+
+slices:
+  bins:
+    contents:
+      common:
+        /usr/bin/irb:
+  rbs:
+    contents:
+      common:
+        /usr/share/ruby/irb/**:
