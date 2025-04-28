@@ -5,10 +5,10 @@ deps:
 
 slices:
   bins:
+    deps:
+      - ruby-irb_bins
+      - rubygems_bins
     contents:
-      deps:
-        - ruby-irb_bins
-        - rubygems_bins
       common:
         /usr/bin/erb:
         /usr/bin/ruby:
@@ -23,12 +23,12 @@ slices:
         /usr/lib64/libruby.so.3.2.2:
         /usr/lib64/ruby/**:
   rbs:
+    deps:
+      - ruby-irb_rbs
+      - rubygem-psych_rbs
+      - rubygems_rbs
+      - rubygem-bigdecimal_rbs
     contents:
-      deps:
-        - ruby-irb_rbs
-        - rubygem-psych_rbs
-        - rubygems_rbs
-        - rubygem-bigdecimal_rbs
       common:
         /usr/share/ruby/**:
         /usr/share/systemtap/**:

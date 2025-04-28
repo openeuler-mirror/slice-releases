@@ -1,7 +1,12 @@
 package: rubygem-bigdecimal
 
 slices:
-  libs:   
+  libs:
+    deps:
+      - glibc_libs
+      - gmp_libs
+      - zlib_libs
+      - libxcrypt_libs
     contents:
       common:
         /usr/lib64/gems/ruby/bigdecimal-3.1.3/**:

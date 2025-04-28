@@ -2,6 +2,12 @@ package: rubygem-psych
 
 slices:
   libs:
+    deps:
+      - libyaml_libs
+      - glibc_libs
+      - gmp_libs
+      - zlib_libs
+      - libxcrypt_libs
     contents:
       common:
         /usr/lib64/gems/ruby/psych-5.0.1/**:
