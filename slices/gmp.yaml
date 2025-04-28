@@ -5,6 +5,8 @@ deps:
 
 slices:
   libs:
+    deps: 
+      - glibc_libs
     contents:
       common:
         /usr/lib64/libgmp.so.10:
