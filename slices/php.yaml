@@ -1,27 +1,28 @@
 package: php
 
 slices:
+  bins:
+    deps:
+      - php-cli_bins
   etc:
+    deps:
+      - php-common_etc
     contents:
       common:
         - /etc/httpd/conf.d/php.conf
         - /etc/httpd/conf.modules.d/20-php.conf
   libs:
     deps:
-      - libxcrypt_libs
-      - ncurses-libs_libncursesw6
-      - libstdc++_libs
       - glibc_libs
-      - libxml2_libs
-      - krb5-libs_libkrb5-3
       - e2fsprogs_libs
+      - libxcrypt_libs
+      - openssl-libs_libs
+      - krb5-libs_libs
       - pcre2_libs
+      - libxml2_libs
       - zlib_libs
-      - libedit_libs
-      - libgcc_libs
-      - xz-libs_libs
-      - keyutils-libs_libs
-      - libselinux_libs
+      - php-common_libs
+      - php-cli_libs
     contents:
       common:
         - /usr/lib64/httpd/modules/libphp.so

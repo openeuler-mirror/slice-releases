@@ -7,6 +7,7 @@ slices:
   libs:
     deps:
       - glibc_libs
+      - ncurses-libs_libs
     contents:
       common:
         - /usr/lib64/libedit.so.*

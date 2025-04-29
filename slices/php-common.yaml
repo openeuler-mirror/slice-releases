@@ -1,0 +1,22 @@
+package: php-common
+
+slices:
+  etc:
+    contents:
+      common:
+        - /etc/php.d/**
+        - /etc/php.ini
+  libs:
+    deps:
+      - glibc_libs
+      - bzip2_libs
+      - openssl-libs_libs
+      - libcurl_libs
+    contents:
+      common:
+        - /usr/lib64/php/modules/**
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/php-common/**
