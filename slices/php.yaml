@@ -1,0 +1,30 @@
+package: php
+
+slices:
+  etc:
+    contents:
+      common:
+        - /etc/httpd/conf.d/php.conf
+        - /etc/httpd/conf.modules.d/20-php.conf
+  libs:
+    deps:
+      - libxcrypt_libs
+      - ncurses-libs_libs
+      - libstdc++_libs
+      - glibc_libs
+      - libxml2_libs
+      - krb5-libs_libs
+      - e2fsprogs_libs
+      - pcre2_libs
+      - zlib_libs
+      - libedit_libs
+      - libgcc_libs
+      - xz-libs_libs
+      - keyutils-libs_libs
+      - libselinux_libs
+    contents:
+      common:
+        - /usr/lib64/httpd/modules/libphp.so
+        - /var/lib/php/opcache
+        - /var/lib/php/session
+        - /var/lib/php/wsdlcache

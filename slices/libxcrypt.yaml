@@ -14,4 +14,4 @@ slices:
   copyright:
     contents:
       common:
-        /usr/share/doc/libxcrypt1/copyright:
+        /usr/share/licenses/libxcrypt/**:
