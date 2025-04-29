@@ -4,6 +4,8 @@ slices:
   libs:
     deps:
       - glibc_libs
+      - xz-libs_libs
+      - zlib_libs
     contents:
       common:
         - /usr/lib64/libxml2.so.*
