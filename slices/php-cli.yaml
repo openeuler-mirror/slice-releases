@@ -11,16 +11,10 @@ slices:
         - /usr/bin/phpize
   libs:
     deps:
-      - glibc_libs
-      - e2fsprogs_libs
       - libxcrypt_libs
-      - openssl-libs_libs
       - libedit_libs
-      - krb5-libs_libs
-      - pcre2_libs
-      - ncurses-libs_libs
+      - krb5-libs_libgssapi-krb5-2
       - libxml2_libs
-      - zlib_libs
       - php-common_libs
       - libstdc++_libs
       - libselinux_libs

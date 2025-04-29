@@ -1,6 +1,11 @@
 package: php
 
 slices:
+  core:
+    deps:
+      - php_bins
+      - php_etc
+      - php_libs
   bins:
     deps:
       - php-cli_bins
@@ -13,15 +18,6 @@ slices:
         - /etc/httpd/conf.modules.d/20-php.conf
   libs:
     deps:
-      - glibc_libs
-      - e2fsprogs_libs
-      - libxcrypt_libs
-      - openssl-libs_libs
-      - krb5-libs_libs
-      - pcre2_libs
-      - libxml2_libs
-      - zlib_libs
-      - php-common_libs
       - php-cli_libs
     contents:
       common:
