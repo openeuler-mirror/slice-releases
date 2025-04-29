@@ -3,7 +3,6 @@ package: cyrus-sasl-lib
 slices:
   libs:
     deps:
-      - glibc_libs
       - libxcrypt_libs
       - gdbm_libs
 

@@ -6,8 +6,6 @@ deps:
 slices:
   libs:
     deps:
-      - glibc_libs
-      - openssl-libs_libs
       - krb5-libs_libgssapi-krb5-2
       - zlib_libs
     contents:
