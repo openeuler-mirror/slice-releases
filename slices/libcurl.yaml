@@ -17,8 +17,6 @@ slices:
       - libnghttp2_libs
       - zlib_libs
 
-
-
     contents:
       common:
         - /usr/lib64/libcurl.so.*
