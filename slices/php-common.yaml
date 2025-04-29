@@ -1,5 +1,8 @@
 package: php-common
 
+deps:
+  - libcurl_copyright
+
 slices:
   etc:
     contents:

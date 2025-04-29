@@ -1,0 +1,29 @@
+package: libcurl
+
+deps:
+  - libcurl_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - brotli_libs
+      - openssl-libs_libs
+      - krb5-libs_libgssapi-krb5-2
+      - libidn2_libs
+      - openldap_libs
+      - libpsl_libs
+      - libssh_libs
+      - libnghttp2_libs
+      - zlib_libs
+
+
+
+    contents:
+      common:
+        - /usr/lib64/libcurl.so.*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/php-common/**

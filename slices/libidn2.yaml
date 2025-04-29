@@ -1,0 +1,19 @@
+package: libidn2
+
+deps:
+  - libidn2_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - libunistring_libs
+
+    contents:
+      common:
+        - /usr/lib64/libidn2.so.*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libidn2/COPYING

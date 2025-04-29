@@ -1,0 +1,18 @@
+package: libpsl
+
+deps:
+  - libpsl_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - libidn2_libs
+      - libunistring_libs
+    contents:
+      common:
+        - /usr/lib64/libpsl.so.*
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libpsl/COPYING

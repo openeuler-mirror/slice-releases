@@ -1,0 +1,23 @@
+package: openldap
+
+deps:
+  - openldap_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - openssl-libs_libs
+      - cyrus-sasl-lib_libs
+
+
+    contents:
+      common:
+        - /usr/lib64/liblber.so.*
+        - /usr/lib64/libldap.so.*
+        - /usr/lib64/libslapi.so.*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/openldap/**
