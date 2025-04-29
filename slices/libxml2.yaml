@@ -1,0 +1,9 @@
+package: libxml2
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libxml2.so.*
