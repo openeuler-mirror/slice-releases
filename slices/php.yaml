@@ -9,11 +9,11 @@ slices:
   libs:
     deps:
       - libxcrypt_libs
-      - ncurses-libs_libs
+      - ncurses-libs_libncursesw6
       - libstdc++_libs
       - glibc_libs
       - libxml2_libs
-      - krb5-libs_libs
+      - krb5-libs_libkrb5-3
       - e2fsprogs_libs
       - pcre2_libs
       - zlib_libs
