@@ -6,15 +6,15 @@ slices:
       - ruby_bins
     contents:
       common:
-        /usr/bin/gem:
+        - /usr/bin/gem
   libs:
     deps:
       - rubygem-openssl_libs
       - rubygem-psych_libs
     contents:
       common:
-        /usr/lib/gems/ruby/**:
-        /usr/lib64/gems/ruby/**:
+        - /usr/lib/gems/ruby/**
+        - /usr/lib64/gems/ruby/**
   rbs:
     deps:
       - rubygem-openssl_rbs

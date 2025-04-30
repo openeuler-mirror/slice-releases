@@ -10,4 +10,4 @@ slices:
   rbs:
     contents:
       common:
-        - /usr/share/ruby/irb/**:
+        - /usr/share/ruby/irb/**

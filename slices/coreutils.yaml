@@ -7,4 +7,4 @@ slices:
         - /usr/bin/env
   libs:
     deps:
-      - glibc
+      - glibc_libs
