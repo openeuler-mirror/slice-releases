@@ -7,11 +7,11 @@ slices:
       - ruby_libs
     contents:
       common:
-        /usr/lib64/gems/ruby/psych-5.0.1/**:
-        /usr/lib64/ruby/psych.so:
+        - /usr/lib64/gems/ruby/psych-5.0.1/**
+        - /usr/lib64/ruby/psych.so
   rbs:
     contents:
       common:
-        /usr/share/gems/gems/psych-5.0.1/lib/**:
-        /usr/share/ruby/psych.rb:
-        /usr/share/gems/specifications/psych-5.0.1.gemspec:
+        - /usr/share/gems/gems/psych-5.0.1/lib/**
+        - /usr/share/ruby/psych.rb
+        - /usr/share/gems/specifications/psych-5.0.1.gemspec
