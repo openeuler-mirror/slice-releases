@@ -1,0 +1,10 @@
+package: coreutils
+
+slices:
+  env:
+    contents:
+      common:
+        - /usr/bin/env
+  libs:
+    deps:
+      - glibc_libs

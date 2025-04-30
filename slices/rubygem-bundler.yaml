@@ -2,12 +2,15 @@ package: rubygem-bundler
 
 slices:
   bins:
+    deps:
+      - coreutils_env
+      - rubygems_bins
     contents:
       common:
-        /usr/bin/bundle:
-        /usr/bin/bundler:
+        - /usr/bin/bundle
+        - /usr/bin/bundler
   rbs:
     contents:
       common:
-        /usr/share/gems/gems/bundler-2.4.10/**:
-        /usr/share/gems/specifications/bundler-2.4.10.gemspec:
+        - /usr/share/gems/gems/bundler-2.4.10/**
+        - /usr/share/gems/specifications/bundler-2.4.10.gemspec
