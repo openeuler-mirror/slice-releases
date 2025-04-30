@@ -4,10 +4,7 @@ slices:
   libs:
     deps:
       - libyaml_libs
-      - glibc_libs
-      - gmp_libs
-      - zlib_libs
-      - libxcrypt_libs
+      - ruby_libs
     contents:
       common:
         /usr/lib64/gems/ruby/psych-5.0.1/**:
@@ -15,6 +12,6 @@ slices:
   rbs:
     contents:
       common:
-        /usr/share/gems/gems/psych-5.0.1/**:
+        /usr/share/gems/gems/psych-5.0.1/lib/**:
         /usr/share/ruby/psych.rb:
         /usr/share/gems/specifications/psych-5.0.1.gemspec:

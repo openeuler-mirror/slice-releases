@@ -2,10 +2,12 @@ package: ruby-irb
 
 slices:
   bins:
+    deps:
+      - ruby_bins
     contents:
       common:
-        /usr/bin/irb:
+        - /usr/bin/irb
   rbs:
     contents:
       common:
-        /usr/share/ruby/irb/**:
+        - /usr/share/ruby/irb/**:

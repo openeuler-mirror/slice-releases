@@ -1,0 +1,15 @@
+package: rubygem-openssl
+
+slices:
+  libs:
+    deps:
+      - openssl-libs_libs
+    contents:
+      common:
+        - /usr/lib64/gems/ruby/openssl-3.1.0/**
+        - /usr/lib64/ruby/openssl.so
+  rbs:
+    contents:
+      common:
+        - /usr/share/gems/gems/openssl-3.1.0/lib/openssl/**
+        - /usr/share/ruby/openssl/**
