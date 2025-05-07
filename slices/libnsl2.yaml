@@ -10,9 +10,9 @@ slices:
       - libtirpc_libs
     contents:
       common:
-        /usr/lib64/libnsl.so*:
+        - /usr/lib64/libnsl.so*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libnsl2/COPYING:
+        - /usr/share/licenses/libnsl2/COPYING

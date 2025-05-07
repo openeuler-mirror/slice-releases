@@ -10,9 +10,9 @@ slices:
       - pcre2_libs
     contents:
       common:
-        /usr/lib64/libselinux.so*:
+        - /usr/lib64/libselinux.so*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libselinux/LICENSE:
+        - /usr/share/licenses/libselinux/LICENSE

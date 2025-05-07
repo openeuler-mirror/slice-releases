@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /lib64/libcrypt.so.*:
+      - /lib64/libcrypt.so.*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libxcrypt/**:
+        - /usr/share/licenses/libxcrypt/**

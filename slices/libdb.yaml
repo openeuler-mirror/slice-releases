@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libdb-5.3.so:
+        - /usr/lib64/libdb-5.3.so
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libdb/LICENSE:
+        - /usr/share/licenses/libdb/LICENSE

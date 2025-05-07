@@ -4,43 +4,43 @@ slices:
   base:
     contents:
       common:
-        /usr/share/zoneinfo/CET:
-        /usr/share/zoneinfo/CST6CDT:
-        /usr/share/zoneinfo/EET:
-        /usr/share/zoneinfo/EST:
-        /usr/share/zoneinfo/EST5EDT:
-        /usr/share/zoneinfo/Factory:
-        /usr/share/zoneinfo/HST:
-        /usr/share/zoneinfo/MET:
-        /usr/share/zoneinfo/MST:
-        /usr/share/zoneinfo/MST7MDT:
-        /usr/share/zoneinfo/PST8PDT:
-        /usr/share/zoneinfo/WET:
-        /usr/share/zoneinfo/iso3166.tab:
-        /usr/share/zoneinfo/leapseconds:
-        /usr/share/zoneinfo/tzdata.zi:
+        - /usr/share/zoneinfo/CET
+        - /usr/share/zoneinfo/CST6CDT
+        - /usr/share/zoneinfo/EET
+        - /usr/share/zoneinfo/EST
+        - /usr/share/zoneinfo/EST5EDT
+        - /usr/share/zoneinfo/Factory
+        - /usr/share/zoneinfo/HST
+        - /usr/share/zoneinfo/MET
+        - /usr/share/zoneinfo/MST
+        - /usr/share/zoneinfo/MST7MDT
+        - /usr/share/zoneinfo/PST8PDT
+        - /usr/share/zoneinfo/WET
+        - /usr/share/zoneinfo/iso3166.tab
+        - /usr/share/zoneinfo/leapseconds
+        - /usr/share/zoneinfo/tzdata.zi
 
   africa:
     deps:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Africa/**:
+        - /usr/share/zoneinfo/Africa/**
 
   america:
     deps:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/America/**:
-        /usr/share/zoneinfo/posixrules:
+        - /usr/share/zoneinfo/America/**
+        - /usr/share/zoneinfo/posixrules
 
   antarctica:
     deps:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Antarctica/**:
+        - /usr/share/zoneinfo/Antarctica/**
 
   arctic:
     deps:
@@ -48,7 +48,7 @@ slices:
       - tzdata_eurasia
     contents:
       common:
-        /usr/share/zoneinfo/Arctic/**:
+        - /usr/share/zoneinfo/Arctic/**
 
   atlantic:
     deps:
@@ -56,49 +56,49 @@ slices:
       - tzdata_eurasia
     contents:
       common:
-        /usr/share/zoneinfo/Atlantic/**:
+        - /usr/share/zoneinfo/Atlantic/**
 
   australia:
     deps:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Australia/**:
+        - /usr/share/zoneinfo/Australia/**
 
   config:
     contents:
       common:
-        /usr/share/zoneinfo/zone.tab:
-        /usr/share/zoneinfo/zone1970.tab:
+        - /usr/share/zoneinfo/zone.tab
+        - /usr/share/zoneinfo/zone1970.tab
 
   etc:
     contents:
       common:
-        /usr/share/zoneinfo/Etc/**:
-        /usr/share/zoneinfo/GMT:
-        /usr/share/zoneinfo/UTC:
+        - /usr/share/zoneinfo/Etc/**
+        - /usr/share/zoneinfo/GMT
+        - /usr/share/zoneinfo/UTC
 
   eurasia:
     essential:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Asia/**:
-        /usr/share/zoneinfo/Europe/**:
+        - /usr/share/zoneinfo/Asia/**
+        - /usr/share/zoneinfo/Europe/**
 
   indian:
     essential:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Indian/**:
+        - /usr/share/zoneinfo/Indian/**
 
   pacific:
     essential:
       - tzdata_config
     contents:
       common:
-        /usr/share/zoneinfo/Pacific/**:
+        - /usr/share/zoneinfo/Pacific/**
 
   zoneinfo:
     deps:

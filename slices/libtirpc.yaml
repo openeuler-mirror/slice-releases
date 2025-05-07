@@ -11,13 +11,13 @@ slices:
       - libtirpc_config
     contents:
       common:
-        /lib64/libtirpc.so.3*:
+        - /lib64/libtirpc.so.3*
   config:
     contents:
       common:
-        /etc/netconfig:
+        - /etc/netconfig
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libtirpc/COPYING:
+        - /usr/share/licenses/libtirpc/COPYING

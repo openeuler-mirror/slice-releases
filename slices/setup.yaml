@@ -7,15 +7,15 @@ slices:
   config:
     contents:
       common:
-        /etc/inputrc:
+        - /etc/inputrc
   
   passwd:
     contents:
       common:
-        /etc/passwd:
-        /etc/shadow:
+        - /etc/passwd
+        - /etc/shadow
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/setup/COPYING:
+        - /usr/share/licenses/setup/COPYING

@@ -10,4 +10,4 @@ slices:
       - libgcc_libs
     contents:
       common:
-        /usr/lib64/libstdc++.so.*:
+        - /usr/lib64/libstdc++.so.*

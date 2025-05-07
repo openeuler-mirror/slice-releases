@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libcares.so.2*:
+        - /usr/lib64/libcares.so.2*
 
   copyright:
     contents:
       common:
-        /usr/share/doc/c-ares/LICENSE.md:
+        - /usr/share/doc/c-ares/LICENSE.md

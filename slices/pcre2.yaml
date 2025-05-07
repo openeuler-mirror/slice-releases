@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libpcre2-8.so*:
+        - /usr/lib64/libpcre2-8.so*
 
   copyright:
     contents:
       common:
-        /usr/share/doc/pcre2/LICENCE:
+        - /usr/share/doc/pcre2/LICENCE
