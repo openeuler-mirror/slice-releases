@@ -11,10 +11,10 @@ slices:
       - setup_config
     contents:
       common:
-        /usr/lib64/libhistory.so.8*:
-        /usr/lib64/libreadline.so.8*:
+        - /usr/lib64/libhistory.so.8*
+        - /usr/lib64/libreadline.so.8*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/readline/COPYING:
+        - /usr/share/licenses/readline/COPYING

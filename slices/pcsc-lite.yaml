@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libpcsclite.so.1*:
+        - /usr/lib64/libpcsclite.so.1*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/pcsc-lite/COPYING:
+        - /usr/share/licenses/pcsc-lite/COPYING

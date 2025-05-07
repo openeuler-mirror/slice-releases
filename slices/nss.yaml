@@ -17,7 +17,7 @@ slices:
       - nss-util_libs
     contents:
       common:
-        /usr/lib64/libnss3.so:
+        - /usr/lib64/libnss3.so
 
   smime:
     deps:
@@ -25,9 +25,9 @@ slices:
       - nspr_libs
     contents:
       common:
-        /usr/lib64/libsmime3.so:
+        - /usr/lib64/libsmime3.so
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/nss/COPYING:
+        - /usr/share/licenses/nss/COPYING

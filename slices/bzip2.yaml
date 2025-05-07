@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libbz2.so.1*:
+        - /usr/lib64/libbz2.so.1*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/bzip2/LICENSE:
+        - /usr/share/licenses/bzip2/LICENSE

@@ -7,9 +7,9 @@ slices:
   libs:
     contents:
       common:
-        /usr/lib/node_modules/xtend/**:
+        - /usr/lib/node_modules/xtend/**
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/nodejs-xtend/LICENSE:
+        - /usr/share/licenses/nodejs-xtend/LICENSE

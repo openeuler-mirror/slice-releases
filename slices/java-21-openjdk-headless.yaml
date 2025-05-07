@@ -25,7 +25,7 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/lib/classlist:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/classlist
 
   # A minimal set of files to run a Java application
   # excluded dependencies:
@@ -46,37 +46,37 @@ slices:
       - tzdata-java_tzdb
     contents:
       common:
-        /etc/java/java-21-openjdk/java-21-openjdk*/conf/jaxp.properties:
-        /etc/java/java-21-openjdk/java-21-openjdk*/conf/logging.properties:
-        /etc/java/java-21-openjdk/java-21-openjdk*/conf/net.properties:
-        /etc/java/java-21-openjdk/java-21-openjdk*/conf/security/java.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk*/conf/security/java.security:
-        /usr/lib/jvm/java-21-openjdk-*/bin/java:
-        /usr/lib/jvm/java-21-openjdk-*/conf:
-        /usr/lib/jvm/java-21-openjdk-*/conf/jaxp.properties:
-        /usr/lib/jvm/java-21-openjdk-*/conf/logging.properties:
-        /usr/lib/jvm/java-21-openjdk-*/conf/net.properties:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/java.policy:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/java.security:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jexec:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jspawnhelper:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jvm.cfg:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libextnet.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjava.so:
+        - /etc/java/java-21-openjdk/java-21-openjdk*/conf/jaxp.properties
+        - /etc/java/java-21-openjdk/java-21-openjdk*/conf/logging.properties
+        - /etc/java/java-21-openjdk/java-21-openjdk*/conf/net.properties
+        - /etc/java/java-21-openjdk/java-21-openjdk*/conf/security/java.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk*/conf/security/java.security
+        - /usr/lib/jvm/java-21-openjdk-*/bin/java
+        - /usr/lib/jvm/java-21-openjdk-*/conf
+        - /usr/lib/jvm/java-21-openjdk-*/conf/jaxp.properties
+        - /usr/lib/jvm/java-21-openjdk-*/conf/logging.properties
+        - /usr/lib/jvm/java-21-openjdk-*/conf/net.properties
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/java.policy
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/java.security
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jexec
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jspawnhelper
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jvm.cfg
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libextnet.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjava.so
         # lib/modules support
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjimage.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjli.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjsig.so:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjimage.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjli.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjsig.so
         # required for IO.
-        /usr/lib/jvm/java-21-openjdk-*/lib/libnet.so:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libnet.so
         # required for IO.
-        /usr/lib/jvm/java-21-openjdk-*/lib/libnio.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libverify.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libzip.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/modules:
-        /usr/lib/jvm/java-21-openjdk-*/lib/server/libjsig.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/server/libjvm.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/tzdb.dat:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libnio.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libverify.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libzip.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/modules
+        - /usr/lib/jvm/java-21-openjdk-*/lib/server/libjsig.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/server/libjvm.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/tzdb.dat
 
   # Native part of jdk.prefs modules
   prefs:
@@ -84,7 +84,7 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libprefs.so:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libprefs.so
 
   # Native part of java.rmi
   rmi:
@@ -92,8 +92,8 @@ slices:
       - java-21-openjdk-headless_security
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/bin/rmiregistry:
-        /usr/lib/jvm/java-21-openjdk-*/lib/librmi.so:
+        - /usr/lib/jvm/java-21-openjdk-*/bin/rmiregistry
+        - /usr/lib/jvm/java-21-openjdk-*/lib/librmi.so
 
   # Native part of the console support
   console:
@@ -101,7 +101,7 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/lib/lible.so:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/lible.so
 
   # Debug support
   debug:
@@ -109,17 +109,11 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libattach.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libdt_socket.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libinstrument.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjdwp.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libsaproc.so:
-          arch:
-            - amd64
-            - arm64
-            - armhf
-            - ppc64el
-            - riscv64
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libattach.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libdt_socket.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libinstrument.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjdwp.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libsaproc.so
 
   # Configuration and native part of Java Management Extensions
   management:
@@ -127,13 +121,13 @@ slices:
       - java-21-openjdk-headless_rmi
     contents:
       common:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/jmxremote.access:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/management.properties:
-        /usr/lib/jvm/java-21-openjdk-*/conf/management/jmxremote.access:
-        /usr/lib/jvm/java-21-openjdk-*/conf/management/management.properties:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_agent.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_ext.so:
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/jmxremote.access
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/management.properties
+        - /usr/lib/jvm/java-21-openjdk-*/conf/management/jmxremote.access
+        - /usr/lib/jvm/java-21-openjdk-*/conf/management/management.properties
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_agent.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_ext.so
 
   # Security configuration files and native libraries
   security:
@@ -143,29 +137,29 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/lib/security/blocked.certs:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/lib/security/default.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/nss.cfg:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/default_US_export.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/default_local.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/exempt_local.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy:
-        /etc/java/java-21-openjdk/java-21-openjdk-*/conf/lib/security/public_suffix_list.dat:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/nss.cfg:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_US_export.policy:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_local.policy:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/exempt_local.policy:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy:
-        /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libj2gss.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libj2pcsc.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libj2pkcs11.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/libjaas.so:
-        /usr/lib/jvm/java-21-openjdk-*/lib/security/blocked.certs:
-        /usr/lib/jvm/java-21-openjdk-*/lib/security/cacerts: {"symlink", "/etc/pki/java/cacerts"}
-        /usr/lib/jvm/java-21-openjdk-*/lib/security/default.policy:
-        /usr/lib/jvm/java-21-openjdk-*/lib/security/public_suffix_list.dat:
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/lib/security/blocked.certs
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/lib/security/default.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/nss.cfg
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/default_US_export.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/default_local.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/limited/exempt_local.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy
+        - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/lib/security/public_suffix_list.dat
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/nss.cfg
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_US_export.policy
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_local.policy
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/exempt_local.policy
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy
+        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libj2gss.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libj2pcsc.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libj2pkcs11.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/libjaas.so
+        - /usr/lib/jvm/java-21-openjdk-*/lib/security/blocked.certs
+        - /usr/lib/jvm/java-21-openjdk-*/lib/security/cacerts
+        - /usr/lib/jvm/java-21-openjdk-*/lib/security/default.policy
+        - /usr/lib/jvm/java-21-openjdk-*/lib/security/public_suffix_list.dat
 
   # OpenJDK tools
   tools:
@@ -173,7 +167,7 @@ slices:
       - java-21-openjdk-headless_security
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/bin/keytool:
+        - /usr/lib/jvm/java-21-openjdk-*/bin/keytool
 
   # Java Flight Recorder configuration and jar file
   jfr:
@@ -181,11 +175,11 @@ slices:
       - java-21-openjdk-headless_core
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jfr/default.jfc:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jfr/profile.jfc:
-        /usr/lib/jvm/java-21-openjdk-*/lib/jrt-fs.jar:
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jfr/default.jfc
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jfr/profile.jfc
+        - /usr/lib/jvm/java-21-openjdk-*/lib/jrt-fs.jar
 
   copyright:
     contents:
       common:
-        /usr/lib/jvm/java-21-openjdk-21*/legal/java.base/LICENSE
+        - /usr/lib/jvm/java-21-openjdk-21*/legal/java.base/LICENSE

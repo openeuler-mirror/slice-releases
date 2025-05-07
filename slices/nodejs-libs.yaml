@@ -21,9 +21,9 @@ slices:
       - zlib_libs
     contents:
       common:
-        /usr/lib64/libnode.so.115:
+        - /usr/lib64/libnode.so.115
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/nodejs-libs/LICENSE:
+        - /usr/share/licenses/nodejs-libs/LICENSE

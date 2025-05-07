@@ -10,9 +10,9 @@ slices:
       - nodejs-libs_libs
     contents:
       common:
-        /usr/bin/node:
+        - /usr/bin/node
 
   copyright:
     contents:
       common:
-        /usr/share/doc/nodejs/copyright:
+        - /usr/share/doc/nodejs/copyright

@@ -7,9 +7,9 @@ slices:
   data:
     contents:
       common:
-        /etc/mime.types:
+        - /etc/mime.types
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/mailcap/COPYING:
+        - /usr/share/licenses/mailcap/COPYING

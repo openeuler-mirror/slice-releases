@@ -4,4 +4,4 @@ slices:
   tzdb:
     contents:
       common:
-        /usr/share/javazi-1.8/tzdb.dat:
+        - /usr/share/javazi-1.8/tzdb.dat

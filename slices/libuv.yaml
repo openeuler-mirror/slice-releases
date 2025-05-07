@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libuv.so.1*:
+        - /usr/lib64/libuv.so.1*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/libuv/LICENSE:
+        - /usr/share/licenses/libuv/LICENSE

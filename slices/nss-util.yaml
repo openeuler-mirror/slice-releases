@@ -10,9 +10,9 @@ slices:
       - nspr_libs
     contents:
       common:
-        /usr/lib64/libnssutil3.so:
+        - /usr/lib64/libnssutil3.so
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/nss-util/COPYING:
+        - /usr/share/licenses/nss-util/COPYING

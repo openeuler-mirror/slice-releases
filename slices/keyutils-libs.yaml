@@ -9,9 +9,9 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libkeyutils.so.*:
+        - /usr/lib64/libkeyutils.so.*
 
   copyright:
     contents:
       common:
-        /usr/share/licenses/keyutils-libs/LICENCE.LGPL:
+        - /usr/share/licenses/keyutils-libs/LICENCE.LGPL

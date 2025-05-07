@@ -14,9 +14,9 @@ slices:
       - openssl-libs_libs
     contents:
       common:
-        /usr/lib64/krb5/plugins/libkrb5/:
-        /usr/lib64/krb5/plugins/preauth/spake.so:
-        /usr/lib64/libkrb5.so.*:
+        - /usr/lib64/krb5/plugins/libkrb5/
+        - /usr/lib64/krb5/plugins/preauth/spake.so
+        - /usr/lib64/libkrb5.so.*
 
   libgssapi-krb5-2:
     deps:
@@ -27,8 +27,8 @@ slices:
       - krb5-libs_libkrb5support0
     contents:
       common:
-        /etc/gss/mech.d/:
-        /usr/lib64/libgssapi_krb5.so.*:
+        - /etc/gss/mech.d/
+        - /usr/lib64/libgssapi_krb5.so.*
 
   libk5crypto3:
     deps:
@@ -36,11 +36,11 @@ slices:
       - krb5-libs_libkrb5support0
     contents:
       common:
-        /usr/lib64/libk5crypto.so.*:
+        - /usr/lib64/libk5crypto.so.*
 
   libkrb5support0:
     deps:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/libkrb5support.so.*:
+        - /usr/lib64/libkrb5support.so.*

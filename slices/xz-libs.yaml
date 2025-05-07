@@ -9,4 +9,4 @@ slices:
       - glibc_libs
     contents:
       common:
-        /usr/lib64/liblzma.so.*:
+        - /usr/lib64/liblzma.so.*
