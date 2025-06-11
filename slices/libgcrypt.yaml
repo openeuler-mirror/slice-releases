@@ -1,0 +1,18 @@
+package: libgcrypt
+
+deps:
+  - libgcrypt_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - libgpg-error_libs
+    contents:
+      common:
+        - /usr/lib64/libgcrypt.so.20*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libgcrypt/COPYING

@@ -1,0 +1,23 @@
+package: attr
+
+deps:
+  - attr_copyright
+
+slices:
+  config:
+    contents:
+      common:
+        - /etc/xattr.conf
+
+  libs:
+    deps:
+      - attr_config
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libattr.so.1*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/attr/COPYING
