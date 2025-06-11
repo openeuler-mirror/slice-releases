@@ -1,8 +1,5 @@
 package: libcurl
 
-deps:
-  - libcurl_copyright
-
 slices:
   libs:
     deps:
@@ -11,12 +8,6 @@ slices:
       - libpsl_libs
       - libssh_libs
       - libnghttp2_libs
-
     contents:
       common:
         - /usr/lib64/libcurl.so.*
-
-  copyright:
-    contents:
-      common:
-        - /usr/share/licenses/php-common/**
