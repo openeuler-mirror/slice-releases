@@ -1,0 +1,14 @@
+package: systemd-libs
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+      - libcap_libs
+      - libgcrypt_libs
+      - lz4_libs
+      - xz-libs_libs
+      - libgpg-error_libs
+    contents:
+      common:
+        - /usr/lib64/libsystemd.so.0*

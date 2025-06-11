@@ -16,6 +16,13 @@ slices:
         - /usr/lib64/libssl.so.*
         - /usr/lib64/ossl-modules/legacy.so
 
+  config:
+    contents:
+      common:
+        - /etc/pki/tls/openssl.cnf
+        - /etc/pki/tls/fipsmodule.cnf
+        - /etc/pki/tls/ct_log_list.cnf
+
   copyright:
     contents:
       common:
