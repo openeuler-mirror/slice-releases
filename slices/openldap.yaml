@@ -8,7 +8,6 @@ slices:
     deps:
       - openssl-libs_libs
       - cyrus-sasl-lib_libs
-
     contents:
       common:
         - /usr/lib64/liblber.so.*
