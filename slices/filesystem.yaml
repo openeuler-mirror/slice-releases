@@ -13,23 +13,23 @@ slices:
   etc:
     contents:
       common:
-        - /etc/
+        - /etc
 
   bin:
     contents:
       common:
         - /bin
         - /sbin
-        - /usr/bin/
-        - /usr/sbin/
+        - /usr/bin
+        - /usr/sbin
 
   lib:
     contents:
       common:
         - /lib
         - /lib64
-        - /usr/lib/
-        - /usr/lib64/
+        - /usr/lib
+        - /usr/lib64
 
   tmp:
     contents:
@@ -39,16 +39,16 @@ slices:
   var:
     contents:
       common:
-        - /run/
-        - /var/cache/
-        - /var/lib/
-        - /var/log/
-        - /var/run/
-        - /var/tmp/
+        - /run
+        - /var/cache
+        - /var/lib
+        - /var/log
+        - /var/run
+        - /var/tmp
 
   home:
     contents:
       common:
-        - /home/
-        - /root/
+        - /home
+        - /root
 
