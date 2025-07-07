@@ -13,8 +13,8 @@ slices:
       - rubygem-psych_libs
     contents:
       common:
-        - /usr/lib/gems/ruby/**
-        - /usr/lib64/gems/ruby/**
+        - /usr/lib/gems/ruby
+        - /usr/lib64/gems/ruby
   rbs:
     deps:
       - rubygem-openssl_rbs

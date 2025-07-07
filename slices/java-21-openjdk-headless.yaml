@@ -53,11 +53,6 @@ slices:
         - /etc/java/java-21-openjdk/java-21-openjdk*/conf/security/java.security
         - /usr/lib/jvm/java-21-openjdk-*/bin/java
         - /usr/lib/jvm/java-21-openjdk-*/conf
-        - /usr/lib/jvm/java-21-openjdk-*/conf/jaxp.properties
-        - /usr/lib/jvm/java-21-openjdk-*/conf/logging.properties
-        - /usr/lib/jvm/java-21-openjdk-*/conf/net.properties
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/java.policy
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/java.security
         - /usr/lib/jvm/java-21-openjdk-*/lib/jexec
         - /usr/lib/jvm/java-21-openjdk-*/lib/jspawnhelper
         - /usr/lib/jvm/java-21-openjdk-*/lib/jvm.cfg
@@ -123,8 +118,6 @@ slices:
       common:
         - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/jmxremote.access
         - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/management/management.properties
-        - /usr/lib/jvm/java-21-openjdk-*/conf/management/jmxremote.access
-        - /usr/lib/jvm/java-21-openjdk-*/conf/management/management.properties
         - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement.so
         - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_agent.so
         - /usr/lib/jvm/java-21-openjdk-*/lib/libmanagement_ext.so
@@ -146,20 +139,10 @@ slices:
         - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy
         - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy
         - /etc/java/java-21-openjdk/java-21-openjdk-*/conf/lib/security/public_suffix_list.dat
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/nss.cfg
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_US_export.policy
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/default_local.policy
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/limited/exempt_local.policy
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_US_export.policy
-        - /usr/lib/jvm/java-21-openjdk-*/conf/security/policy/unlimited/default_local.policy
         - /usr/lib/jvm/java-21-openjdk-*/lib/libj2gss.so
         - /usr/lib/jvm/java-21-openjdk-*/lib/libj2pcsc.so
         - /usr/lib/jvm/java-21-openjdk-*/lib/libj2pkcs11.so
         - /usr/lib/jvm/java-21-openjdk-*/lib/libjaas.so
-        - /usr/lib/jvm/java-21-openjdk-*/lib/security/blocked.certs
-        - /usr/lib/jvm/java-21-openjdk-*/lib/security/cacerts
-        - /usr/lib/jvm/java-21-openjdk-*/lib/security/default.policy
-        - /usr/lib/jvm/java-21-openjdk-*/lib/security/public_suffix_list.dat
 
   # OpenJDK tools
   tools:
