@@ -1,0 +1,59 @@
+package: ca-certificates
+
+slices:
+  etc:
+    contents:
+      common:
+        - /etc/ssl/certs
+        - /etc/pki/ca-trust/**
+        - /etc/pki/java/**
+        - /etc/pki/tls/**
+        - /etc/pki/tls/certs/**
+        - /etc/pki/ca-trust/extracted/**
+        - /etc/pki/ca-trust/source/**
+        - /etc/pki/ca-trust/source/blacklist/**
+        - /etc/pki/ca-trust/source/anchors/**
+        - /etc/pki/ca-trust/extracted/edk2/**
+        - /etc/pki/ca-trust/extracted/java/**
+        - /etc/pki/ca-trust/extracted/pem/**
+        - /etc/pki/ca-trust/extracted/openssl/**
+        - /usr/share/man/man8/ca-legacy.8.gz
+        - /etc/pki/ca-trust/extracted/openssl/ca-bundle.trust.crt
+        - /etc/pki/ca-trust/extracted/pem/objsign-ca-bundle.pem
+
+
+  bins:
+    deps:
+      - bash_bins
+      - coreutils_basic-operations
+      - coreutils_changing-file-attributes
+      - coreutils_conditions
+      - coreutils_file-name-manipulation
+      - coreutils_operating-on-sorted-files
+      - coreutils_output-of-entire-files
+      - coreutils_printing-text
+      - coreutils_special-file-types
+      - coreutils_summarizing-files
+      - coreutils_directory-listing
+      - findutils_bins
+      - openssl_bins
+      - openssl-libs_config
+      - p11-kit_bins
+      - p11-kit-server_bins
+      - p11-kit-trust_bins
+    contents:
+      common:
+        - /usr/bin/ca-legacy
+        - /usr/bin/update-ca-trust
+
+  data-sharing:
+    contents:
+      common:
+        - /usr/share/pki/ca-trust-legacy/**
+        - /usr/share/pki/ca-trust-source/**
+  
+  static:
+    deps:
+      - ca-certificates_etc
+      - ca-certificates_bins
+      - ca-certificates_data-sharing

@@ -1,0 +1,19 @@
+package: sed
+
+essential:
+  - sed_copyright
+
+slices:
+  bins:
+    deps:
+      - libacl_libs
+      - glibc_libs
+      - libselinux_libs
+    contents:
+      common:
+        - /usr/bin/sed
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/sed/COPYING

@@ -1,0 +1,17 @@
+package: libgpg-error
+
+deps:
+  - libgpg-error_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libgpg-error.so.0*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libgpg-error/COPYING

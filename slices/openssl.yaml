@@ -1,0 +1,19 @@
+package: openssl
+
+deps:
+  - openssl_copyright
+
+slices:
+  bins:
+    deps:
+      - glibc_config
+      - glibc_libs
+      - openssl-libs_libs
+    contents:
+      common:
+        - /usr/bin/openssl
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/openssl/LICENSE.txt

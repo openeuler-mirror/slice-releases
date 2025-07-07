@@ -1,0 +1,27 @@
+package: p11-kit-server
+
+slices:
+  bins:
+    deps:
+      - glibc_libs
+      - libffi_libs
+      - p11-kit_libs
+      - libtasn1_libs
+      - systemd-libs_libs
+      - libcap_libs
+      - libgcrypt_libs
+      - lz4_libs
+      - xz-libs_libs
+      - libgpg-error_libs
+      - p11-kit-server_libs
+    contents:
+      common:
+        - /usr/libexec/p11-kit/p11-kit-server
+
+  libs:
+    deps:
+      - glibc_libs
+      - libffi_libs
+    contents:
+      common:
+        - /usr/lib64/pkcs11/p11-kit-client.so

@@ -1,0 +1,29 @@
+package: p11-kit-trust
+
+slices:
+  bins:
+    deps:
+      - glibc_libs
+      - p11-kit_libs
+      - libtasn1_libs
+      - libffi_libs
+      - p11-kit-trust_config
+      - p11-kit-trust_libs
+    contents:
+      common:
+        - /usr/bin/trust
+        - /usr/libexec/p11-kit/trust-extract-compat
+
+  libs:
+    deps:
+      - glibc_libs
+      - libtasn1_libs
+    contents:
+      common:
+        - /usr/lib64/libnssckbi.so
+        - /usr/lib64/pkcs11/p11-kit-trust.so
+
+  config:
+    contents:
+      common:
+        - /usr/share/p11-kit/modules/p11-kit-trust.module

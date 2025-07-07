@@ -1,0 +1,19 @@
+package: findutils
+
+deps:
+  - findutils_copyright
+
+slices:
+  bins:
+    deps:
+      - glibc_libs
+      - libselinux_libs
+    contents:
+      common:
+        - /usr/bin/find
+        - /usr/bin/xargs
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/findutils/COPYING
