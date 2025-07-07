@@ -1,0 +1,27 @@
+package: php
+
+slices:
+  core:
+    deps:
+      - php_bins
+      - php_etc
+      - php_libs
+  bins:
+    deps:
+      - php-cli_bins
+  etc:
+    deps:
+      - php-common_etc
+    contents:
+      common:
+        - /etc/httpd/conf.d/php.conf
+        - /etc/httpd/conf.modules.d/20-php.conf
+  libs:
+    deps:
+      - php-cli_libs
+    contents:
+      common:
+        - /usr/lib64/httpd/modules/libphp.so
+        - /var/lib/php/opcache
+        - /var/lib/php/session
+        - /var/lib/php/wsdlcache

@@ -1,0 +1,26 @@
+package: python3-wheel
+
+deps:
+  - python3-wheel_copyright
+
+slices:
+  bin:
+    deps:
+      - python3_bins
+    contents:
+      common:
+        - /usr/bin/wheel-3
+        - /usr/bin/wheel-3.11
+
+  libs:
+    deps:
+      - python3_standard
+    contents:
+      common:
+        - /usr/lib/python3.11/site-packages/wheel-*.dist-info/**
+        - /usr/lib/python3.11/site-packages/wheel/**
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/python3-wheel/LICENSE.txt

@@ -1,0 +1,20 @@
+package: php-cli
+
+slices:
+  bins:
+    contents:
+      common:
+        - /usr/bin/phar
+        - /usr/bin/phar.phar
+        - /usr/bin/php
+        - /usr/bin/php-cgi
+        - /usr/bin/phpize
+  libs:
+    deps:
+      - libxcrypt_libs
+      - libedit_libs
+      - krb5-libs_libgssapi-krb5-2
+      - libxml2_libs
+      - php-common_libs
+      - libstdc++_libs
+      - libselinux_libs

@@ -1,0 +1,12 @@
+package: cyrus-sasl-lib
+
+slices:
+  libs:
+    deps:
+      - libxcrypt_libs
+      - gdbm_libs
+
+    contents:
+      common:
+        - /usr/lib64/libsasl2.so.*
+        - /usr/lib64/sasl2/**

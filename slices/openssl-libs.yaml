@@ -1,0 +1,29 @@
+package: openssl-libs
+
+deps:
+  - openssl-libs_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/engines-3/afalg.so
+        - /usr/lib64/engines-3/loader_attic.so
+        - /usr/lib64/engines-3/padlock.so
+        - /usr/lib64/libcrypto.so.*
+        - /usr/lib64/libssl.so.*
+        - /usr/lib64/ossl-modules/legacy.so
+
+  config:
+    contents:
+      common:
+        - /etc/pki/tls/openssl.cnf
+        - /etc/pki/tls/fipsmodule.cnf
+        - /etc/pki/tls/ct_log_list.cnf
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/openssl-libs/LICENSE.txt

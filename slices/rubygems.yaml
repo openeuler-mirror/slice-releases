@@ -1,0 +1,25 @@
+package: rubygems
+
+slices:
+  bins:
+    deps:
+      - ruby_bins
+    contents:
+      common:
+        - /usr/bin/gem
+  libs:
+    deps:
+      - rubygem-openssl_libs
+      - rubygem-psych_libs
+    contents:
+      common:
+        - /usr/lib/gems/ruby
+        - /usr/lib64/gems/ruby
+  rbs:
+    deps:
+      - rubygem-openssl_rbs
+      - rubygem-psych_rbs
+    contents:
+      common:
+        - /usr/share/gems/**
+        - /usr/share/rubygems/**
