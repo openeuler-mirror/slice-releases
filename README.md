@@ -8,6 +8,8 @@
 #### Slice Releases
 每个openEuler版本的slice release由不同的分支承载，且分支以对应的openEuler版本命名。当前官方支持的slice release如下：
 - [`openEuler-24.03-LTS`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS/)
+- [`openEuler-24.03-LTS-SP1`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS-SP1/)
+- [`openEuler-24.03-LTS-SP2`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS-SP2/)
 
 #### SDF说明
 SDF定义了openEuler软件包切分成不同slice的规则，软件包`A`的SDF文件格式如下：

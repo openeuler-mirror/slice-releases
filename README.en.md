@@ -8,6 +8,8 @@ This repository contains the Slice Definition File (SDF) source code for openEul
 #### Slice Releases
 Slice releases for different openEuler versions are hosted in version-specific branches (named by openEuler releases). Below is the list of currently supported official slice releases:
 - [`openEuler-24.03-LTS`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS/)
+- [`openEuler-24.03-LTS-SP1`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS-SP1/)
+- [`openEuler-24.03-LTS-SP2`](https://gitee.com/openeuler/slice-releases/tree/openEuler-24.03-LTS-SP2/)
 
 #### Slice Definition Files
 SDFs define how openEuler packages are splitted into discrete slices. Below is the SDF format for package `A`:
