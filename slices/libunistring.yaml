@@ -1,0 +1,16 @@
+package: libunistring
+
+deps:
+  - libunistring_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libunistring.so.*
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libunistring/COPYING

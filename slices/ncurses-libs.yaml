@@ -1,0 +1,28 @@
+package: ncurses-libs
+
+deps:
+  - ncurses-libs_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libtinfo.so.*
+        - /usr/lib64/libtic.so.*    
+
+  libncursesw6:
+    deps:
+      - glibc_libs
+      - ncurses-libs_libs
+    contents:
+      common:
+        - /usr/lib64/libncurses.so.*
+        - /usr/lib64/libncursesw.so.*
+        - /usr/lib64/libform.so.*
+        - /usr/lib64/libformw.so.*
+        - /usr/lib64/libmenu.so.*
+        - /usr/lib64/libmenuw.so.*
+        - /usr/lib64/libpanel.so.*
+        - /usr/lib64/libpanelw.so.*

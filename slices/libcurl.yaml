@@ -1,0 +1,13 @@
+package: libcurl
+
+slices:
+  libs:
+    deps:
+      - brotli_libs
+      - openldap_libs
+      - libpsl_libs
+      - libssh_libs
+      - libnghttp2_libs
+    contents:
+      common:
+        - /usr/lib64/libcurl.so.*

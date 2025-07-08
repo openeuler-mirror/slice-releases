@@ -1,0 +1,7 @@
+package: rubygem-did_you_mean
+
+slices:
+  rbs:
+    contents:
+      common:
+        - /usr/share/ruby/did_you_mean/**
