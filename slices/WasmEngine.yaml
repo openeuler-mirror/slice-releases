@@ -1,0 +1,13 @@
+package: WasmEngine
+
+slices:
+  bins:
+    deps:
+      - ca-certificates_etc
+      - glibc_libs
+      - libgcc_libs
+      - openssl-libs_libs
+      - zlib_libs
+    contents:
+      common:
+        - /usr/bin/wasm_engine
