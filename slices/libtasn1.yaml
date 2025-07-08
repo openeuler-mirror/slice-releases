@@ -1,0 +1,17 @@
+package: libtasn1
+
+deps:
+  - libtasn1_copyright
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libtasn1.so.6*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/libtasn1/COPYING

@@ -1,0 +1,36 @@
+package: git-core
+
+deps:
+  - git-core_copyright
+
+slices:
+  bins:
+    deps:
+      - glibc_libs
+      - pcre2_libs
+      - zlib_libs
+    contents:
+      common:
+        - /usr/bin/git
+
+  http-support:
+    deps:
+      - git-core_bins
+      - libcurl_libs
+      - expat_libs
+    contents:
+      common:
+        - /usr/libexec/git-core/git-remote-http
+        - /usr/libexec/git-core/git-remote-https
+
+  ftp-support:
+    deps:
+      - git-core_http-support
+    contents:
+      common:
+        - /usr/libexec/git-core/git-remote-ftp
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/git-core/COPYING

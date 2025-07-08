@@ -1,0 +1,29 @@
+package: bash
+
+essential:
+  - bash_copyright
+
+slices:
+  config:
+    contents:
+      common:
+        - /etc/skel/.bash_logout
+        - /etc/skel/.bashrc
+        - /etc/skel/.bash_profile
+        - /etc/profile.d/alias.sh
+
+  bins:
+    deps:
+      - bash_config
+      - glibc_libs
+      - ncurses-libs_libs
+      - filesystem_base
+    contents:
+      common:
+        - /usr/bin/bash
+        - /usr/bin/sh
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/licenses/bash/COPYING

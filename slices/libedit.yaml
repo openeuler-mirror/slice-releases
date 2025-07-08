@@ -1,0 +1,17 @@
+package: libedit
+
+deps:
+  - libedit_copyright
+
+slices:
+  libs:
+    deps:
+      - ncurses-libs_libncursesw6
+    contents:
+      common:
+        - /usr/lib64/libedit.so.*
+
+  copyright:
+    contents:
+      common:
+        - /usr/share/doc/libedit/COPYING

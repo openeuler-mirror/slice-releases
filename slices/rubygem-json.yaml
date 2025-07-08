@@ -1,0 +1,15 @@
+package: rubygem-json
+
+slices:
+  libs:
+    contents:
+      common:
+        - /usr/lib64/gems/ruby/json-2.6.3/**
+        - /usr/lib64/ruby/json
+  rbs:
+    contents:
+      common:
+        - /usr/share/gems/gems/json-2.6.3/**
+        - /usr/share/gems/specifications/json-2.6.3.gemspec
+        - /usr/share/ruby/json
+        - /usr/share/ruby/json.rb

@@ -1,0 +1,9 @@
+package: libacl
+
+slices:
+  libs:
+    deps:
+      - glibc_libs
+    contents:
+      common:
+        - /usr/lib64/libacl.so.1*

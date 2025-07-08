@@ -1,0 +1,54 @@
+package: filesystem
+
+slices:
+  base:
+    deps:
+      - filesystem_bin
+      - filesystem_etc
+      - filesystem_home
+      - filesystem_lib
+      - filesystem_tmp
+      - filesystem_var
+
+  etc:
+    contents:
+      common:
+        - /etc
+
+  bin:
+    contents:
+      common:
+        - /bin
+        - /sbin
+        - /usr/bin
+        - /usr/sbin
+
+  lib:
+    contents:
+      common:
+        - /lib
+        - /lib64
+        - /usr/lib
+        - /usr/lib64
+
+  tmp:
+    contents:
+      common:
+        - /tmp/
+
+  var:
+    contents:
+      common:
+        - /run
+        - /var/cache
+        - /var/lib
+        - /var/log
+        - /var/run
+        - /var/tmp
+
+  home:
+    contents:
+      common:
+        - /home
+        - /root
+
